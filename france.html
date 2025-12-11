@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>France - Adam's Trip</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="main-header">
+    <div class="header-container">
+      <div class="logo-section">
+        <a href="index.html" style="text-decoration: none; display: flex; align-items: center; gap: 1rem;">
+          <div class="logo">✈</div>
+          <div class="logo-text">
+            <h1 class="logo-title">
+              <span class="logo-part">adam's</span>
+              <span class="logo-airplane">✈</span>
+              <span class="logo-part">rip</span>
+            </h1>
+            <p class="logo-subtitle">Travel Adventures</p>
+          </div>
+        </a>
+      </div>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Back to Home</a>
+        <a href="index.html#trips" class="nav-link">My Trips</a>
+        <a href="index.html#videos" class="nav-link">Videos</a>
+      </nav>
+    </div>
+  </header>
+
+  <div class="country-detail-header" style="background-image: url('https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=1920');">
+    <div class="country-detail-overlay"></div>
+    <h1 class="country-detail-title">France</h1>
+  </div>
+
+  <div class="country-content">
+    <!-- Important Cities Section -->
+    <section class="cities-section">
+      <h2 class="section-title">Important Cities</h2>
+      <div class="cities-grid">
+        <div class="city-card">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800" alt="Paris">
+          <div class="city-card-content">
+            <h3>Paris</h3>
+            <p>The City of Light, famous for the Eiffel Tower, Louvre Museum, and charming cafes along the Seine River.</p>
+          </div>
+        </div>
+        <div class="city-card">
+          <img src="https://images.unsplash.com/photo-1499856871958-5b962c5a1c88?w=800" alt="Nice">
+          <div class="city-card-content">
+            <h3>Nice</h3>
+            <p>Beautiful Mediterranean city with stunning beaches, vibrant markets, and the famous Promenade des Anglais.</p>
+          </div>
+        </div>
+        <div class="city-card">
+          <img src="https://images.unsplash.com/photo-1586872381147-b875958743aa?w=800" alt="Lyon">
+          <div class="city-card-content">
+            <h3>Lyon</h3>
+            <p>Gastronomic capital of France, known for its Renaissance architecture and vibrant food scene.</p>
+          </div>
+        </div>
+        <div class="city-card">
+          <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800" alt="Marseille">
+          <div class="city-card-content">
+            <h3>Marseille</h3>
+            <p>Historic port city with rich cultural heritage and beautiful coastal views.</p>
+          </div>
+        </div>
+        <div class="city-card">
+          <div class="photo-upload-placeholder">
+            <input type="file" accept="image/*" class="photo-upload-input" id="city5-upload" onchange="handlePhotoUpload(this, 'city5-preview')">
+            <label for="city5-upload" class="photo-upload-label">
+              <span class="upload-icon">📷</span>
+              <span class="upload-text">Click to upload your photo</span>
+            </label>
+            <img src="" alt="" class="uploaded-photo" id="city5-preview" style="display: none;">
+          </div>
+          <div class="city-card-content">
+            <input type="text" placeholder="City Name" class="city-name-input" style="width: 100%; padding: 0.5rem; margin-bottom: 0.5rem; border: 1px solid #ddd; border-radius: 5px; font-size: 1.5rem; font-weight: bold;">
+            <textarea placeholder="Add your description here..." class="city-desc-input" style="width: 100%; padding: 0.5rem; border: 1px solid #ddd; border-radius: 5px; min-height: 60px; font-family: inherit; resize: vertical;"></textarea>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Important Features Section -->
+    <section class="features-section">
+      <h2 class="section-title">Must-See Attractions</h2>
+      <div class="features-grid">
+        <div class="feature-card">
+          <img src="https://images.unsplash.com/photo-1511739001486-6bfe10ce785f?w=800" alt="Eiffel Tower">
+          <div class="feature-card-content">
+            <h3>Eiffel Tower</h3>
+            <p>Iconic iron lattice tower and symbol of Paris, offering breathtaking views of the city.</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <img src="https://images.unsplash.com/photo-1598300042247-d088f8ab3a91?w=800" alt="Louvre Museum">
+          <div class="feature-card-content">
+            <h3>Louvre Museum</h3>
+            <p>World's largest art museum and home to the Mona Lisa and thousands of other masterpieces.</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <img src="https://images.unsplash.com/photo-1564501049412-61c2a3083791?w=800" alt="Versailles">
+          <div class="feature-card-content">
+            <h3>Palace of Versailles</h3>
+            <p>Opulent royal chateau with magnificent gardens and Hall of Mirrors.</p>
+          </div>
+        </div>
+        <div class="feature-card">
+          <img src="https://images.unsplash.com/photo-1499856871958-5b962c5a1c88?w=800" alt="Mont Saint-Michel">
+          <div class="feature-card-content">
+            <h3>Mont Saint-Michel</h3>
+            <p>Medieval abbey perched on a rocky island, one of France's most recognizable landmarks.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="main-footer">
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 2025 Adam's Trip. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adam's Trip - Travel Adventures</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Header with Logo and Navigation -->
+  <header class="main-header">
+    <div class="header-container">
+      <div class="logo-section">
+        <div class="logo">✈</div>
+        <div class="logo-text">
+          <h1 class="logo-title">
+            <span class="logo-part">adam's</span>
+            <span class="logo-airplane">✈</span>
+            <span class="logo-part">rip</span>
+          </h1>
+          <p class="logo-subtitle">Travel Adventures</p>
+        </div>
+      </div>
+      <div class="header-right">
+        <div class="language-selector">
+          <button class="lang-btn active" data-lang="en">English</button>
+          <button class="lang-btn others-btn" id="othersBtn">Others</button>
+          <div class="language-dropdown" id="languageDropdown">
+            <a href="#" data-lang="tr">Türkçe</a>
+            <a href="#" data-lang="fr">Français</a>
+            <a href="#" data-lang="es">Español</a>
+            <a href="#" data-lang="ar">العربية</a>
+          </div>
+        </div>
+        <nav class="main-nav">
+          <a href="#trips" class="nav-link" data-en="My Trips" data-tr="Gezilerim">My Trips</a>
+          <a href="#notes" class="nav-link" data-en="Notes" data-tr="Notlar">Notes</a>
+          <a href="#guide" class="nav-link" data-en="Guide" data-tr="Rehber">Guide</a>
+          <a href="#videos" class="nav-link" data-en="Videos" data-tr="Videolar">Videos</a>
+          <a href="#discover" class="nav-link" data-en="Discover" data-tr="Keşfet">Discover</a>
+          <a href="#contact" class="nav-link" data-en="Contact" data-tr="Kontakt">Contact</a>
+        </nav>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section with Cappadocia Background Image -->
+  <section class="hero-section">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h2 class="hero-title" data-en="Explore the World" data-tr="Dünyayı Keşfet">Explore the World</h2>
+      <p class="hero-subtitle" data-en="Unforgettable Travel Experiences" data-tr="Unutulmaz Seyahat Deneyimleri">Unforgettable Travel Experiences</p>
+      
+      <!-- Search Bar -->
+      <div class="search-container">
+        <form action="https://www.google.com/search" method="get" target="_blank" class="search-form">
+          <input type="text" name="q" class="search-input" placeholder="Search for countries, cities, or destinations..." data-en-placeholder="Search for countries, cities, or destinations..." data-tr-placeholder="Ülke, şehir veya destinasyon ara...">
+          <button type="submit" class="search-button">🔍 Search</button>
+        </form>
+      </div>
+
+      <!-- Quick Links -->
+      <div class="quick-links">
+        <a href="https://www.google.com/maps" target="_blank" class="quick-link">
+          <span class="quick-link-icon">🗺️</span>
+          <span>Google Maps</span>
+        </a>
+        <a href="https://www.google.com/travel/flights" target="_blank" class="quick-link">
+          <span class="quick-link-icon">✈️</span>
+          <span>Google Flights</span>
+        </a>
+        <a href="https://www.booking.com" target="_blank" class="quick-link">
+          <span class="quick-link-icon">🏨</span>
+          <span>Booking.com</span>
+        </a>
+      </div>
+
+      <!-- Visited Countries Gallery -->
+      <div class="countries-gallery">
+        <div class="country-item">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=200" alt="France" class="country-image">
+          <p class="country-name">France</p>
+          <a href="france.html" class="country-btn">Details</a>
+        </div>
+        <div class="country-item">
+          <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=200" alt="England" class="country-image">
+          <p class="country-name">England</p>
+          <a href="england.html" class="country-btn">Details</a>
+        </div>
+        <div class="country-item">
+          <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=200" alt="Germany" class="country-image">
+          <p class="country-name">Germany</p>
+          <a href="germany.html" class="country-btn">Details</a>
+        </div>
+        <div class="country-item">
+          <img src="https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?w=200" alt="Italy" class="country-image">
+          <p class="country-name">Italy</p>
+          <a href="italy.html" class="country-btn">Details</a>
+        </div>
+        <div class="country-item">
+          <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=200" alt="Turkey" class="country-image">
+          <p class="country-name">Turkey</p>
+          <a href="turkey.html" class="country-btn">Details</a>
+        </div>
+        <div class="country-item">
+          <img src="https://images.unsplash.com/photo-1539650116574-75c0c6d73a6e?w=200" alt="Egypt" class="country-image">
+          <p class="country-name">Egypt</p>
+          <a href="egypt.html" class="country-btn">Details</a>
+        </div>
+        <div class="country-item">
+          <img src="https://images.unsplash.com/photo-1496442226666-8d4d0e62e6e9?w=200" alt="USA" class="country-image">
+          <p class="country-name">USA</p>
+          <a href="usa.html" class="country-btn">Details</a>
+        </div>
+        <div class="country-item">
+          <img src="https://images.unsplash.com/photo-1519834785169-98be25ec3f84?w=200" alt="Canada" class="country-image">
+          <p class="country-name">Canada</p>
+          <a href="canada.html" class="country-btn">Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- My Travel List Section -->
+  <section id="trips" class="content-section travel-list-section">
+    <div class="container">
+      <h2 class="section-title" data-en="My Travel List" data-tr="Gezi Listem">My Travel List</h2>
+      <div class="travel-grid">
+        <a href="france.html" class="travel-card">
+          <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=400" alt="France">
+          <div class="travel-card-content">
+            <h3>France</h3>
+            <p>Paris, Nice, Lyon</p>
+            <span class="travel-date">2024</span>
+          </div>
+        </a>
+        <a href="italy.html" class="travel-card">
+          <img src="https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?w=400" alt="Italy">
+          <div class="travel-card-content">
+            <h3>Italy</h3>
+            <p>Rome, Venice, Florence</p>
+            <span class="travel-date">2024</span>
+          </div>
+        </a>
+        <a href="england.html" class="travel-card">
+          <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=400" alt="England">
+          <div class="travel-card-content">
+            <h3>England</h3>
+            <p>London, Oxford, Cambridge</p>
+            <span class="travel-date">2023</span>
+          </div>
+        </a>
+        <a href="turkey.html" class="travel-card">
+          <img src="https://images.unsplash.com/photo-1524231757912-21f4fe3a7200?w=400" alt="Turkey">
+          <div class="travel-card-content">
+            <h3>Turkey</h3>
+            <p>Istanbul, Cappadocia, Antalya</p>
+            <span class="travel-date">2023</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Latest Videos Section -->
+  <section id="videos" class="content-section videos-section">
+    <div class="container">
+      <h2 class="section-title" data-en="Latest Videos" data-tr="Son Eklenen Videolar">Latest Videos</h2>
+      <div class="videos-grid">
+        <div class="video-card">
+          <div class="video-thumbnail">
+            <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=400" alt="Video">
+            <div class="play-button">▶</div>
+          </div>
+          <h3>Cappadocia Balloon Experience</h3>
+          <p class="video-date" data-en="2 days ago" data-tr="2 gün önce">2 days ago</p>
+        </div>
+        <div class="video-card">
+          <div class="video-thumbnail">
+            <img src="https://images.unsplash.com/photo-1515542622106-78bda8ba0e5b?w=400" alt="Video">
+            <div class="play-button">▶</div>
+          </div>
+          <h3>Walking Through Paris Streets</h3>
+          <p class="video-date" data-en="5 days ago" data-tr="5 gün önce">5 days ago</p>
+        </div>
+        <div class="video-card">
+          <div class="video-thumbnail">
+            <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=400" alt="Video">
+            <div class="play-button">▶</div>
+          </div>
+          <h3>London City Tour</h3>
+          <p class="video-date" data-en="1 week ago" data-tr="1 hafta önce">1 week ago</p>
+        </div>
+        <div class="video-card">
+          <div class="video-thumbnail">
+            <img src="https://images.unsplash.com/photo-1467269204594-9661b134dd2b?w=400" alt="Video">
+            <div class="play-button">▶</div>
+          </div>
+          <h3>German Architecture</h3>
+          <p class="video-date" data-en="2 weeks ago" data-tr="2 hafta önce">2 weeks ago</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Places to Visit Section -->
+  <section class="content-section places-section">
+    <div class="container">
+      <h2 class="section-title" data-en="Places to Visit" data-tr="Gezilecek Yerler">Places to Visit</h2>
+      <div class="places-grid">
+        <div class="place-card">
+          <img src="https://images.unsplash.com/photo-1535498730771-e735b998cd64?w=400" alt="Florida">
+          <h3>Florida</h3>
+        </div>
+        <div class="place-card">
+          <img src="https://images.unsplash.com/photo-1519494026892-80bbd2d6fd0d?w=400" alt="Seattle">
+          <h3>Seattle</h3>
+        </div>
+        <div class="place-card">
+          <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=400" alt="Hawaii">
+          <h3>Hawaii</h3>
+        </div>
+        <div class="place-card">
+          <img src="https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=400" alt="Japan">
+          <h3>Japan</h3>
+        </div>
+        <div class="place-card">
+          <img src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=400" alt="Australia">
+          <h3>Australia</h3>
+        </div>
+        <div class="place-card">
+          <img src="https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?w=400" alt="England">
+          <h3>England</h3>
+        </div>
+        <div class="place-card">
+          <img src="https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=400" alt="Puerto Rico">
+          <h3>Puerto Rico</h3>
+        </div>
+        <div class="place-card">
+          <img src="https://images.unsplash.com/photo-1555993536-0e41b8c0c8b3?w=400" alt="Boston">
+          <h3>Boston</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Travel Guide Section -->
+  <section id="guide" class="content-section guide-section">
+    <div class="container">
+      <h2 class="section-title" data-en="Travel Guide" data-tr="Gezi Rehberi">Travel Guide</h2>
+      <div class="guide-grid">
+        <div class="guide-card">
+          <div class="guide-icon">📋</div>
+          <h3 data-en="Planning" data-tr="Planlama">Planning</h3>
+          <p data-en="Tips and recommendations for planning your trip" data-tr="Gezi planlamanız için ipuçları ve öneriler">Tips and recommendations for planning your trip</p>
+        </div>
+        <div class="guide-card">
+          <div class="guide-icon">💼</div>
+          <h3 data-en="Packing" data-tr="Çanta Hazırlığı">Packing</h3>
+          <p data-en="List of essentials to bring with you" data-tr="Yanınıza almanız gerekenler listesi">List of essentials to bring with you</p>
+        </div>
+        <div class="guide-card">
+          <div class="guide-icon">🏨</div>
+          <h3 data-en="Accommodation" data-tr="Konaklama">Accommodation</h3>
+          <p data-en="Best hotel and accommodation recommendations" data-tr="En iyi otel ve konaklama önerileri">Best hotel and accommodation recommendations</p>
+        </div>
+        <div class="guide-card">
+          <div class="guide-icon">🍽️</div>
+          <h3 data-en="Food" data-tr="Yemek">Food</h3>
+          <p data-en="Must-try dishes in your destination" data-tr="Gittiğiniz yerlerde mutlaka denemeniz gerekenler">Must-try dishes in your destination</p>
+        </div>
+        <div class="guide-card">
+          <div class="guide-icon">🚗</div>
+          <h3 data-en="Transportation" data-tr="Ulaşım">Transportation</h3>
+          <p data-en="City transportation guide" data-tr="Şehir içi ulaşım rehberi">City transportation guide</p>
+        </div>
+        <div class="guide-card">
+          <div class="guide-icon">💰</div>
+          <h3 data-en="Budget" data-tr="Bütçe">Budget</h3>
+          <p data-en="Economic travel planning" data-tr="Ekonomik gezi planlaması">Economic travel planning</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact" class="main-footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h3 data-en="About Us" data-tr="Hakkımızda">About Us</h3>
+          <p data-en="Explore the world with Adam's Trip. Collect unforgettable memories and share your travel adventures." data-tr="Adam Trip ile dünyayı keşfedin. Unutulmaz anılar biriktirin ve seyahat maceralarınızı paylaşın.">Explore the world with Adam's Trip. Collect unforgettable memories and share your travel adventures.</p>
+        </div>
+        <div class="footer-section">
+          <h3 data-en="Contact" data-tr="İletişim">Contact</h3>
+          <p>Email: info@adam-trip.com</p>
+          <p>Phone: +1 (555) 123-4567</p>
+          <div class="social-links">
+            <a href="#">Instagram</a>
+            <a href="#">YouTube</a>
+            <a href="#">Facebook</a>
+          </div>
+        </div>
+        <div class="footer-section">
+          <h3 data-en="Quick Links" data-tr="Hızlı Linkler">Quick Links</h3>
+          <a href="#trips" data-en="My Trips" data-tr="Gezilerim">My Trips</a>
+          <a href="#notes" data-en="Notes" data-tr="Notlar">Notes</a>
+          <a href="#guide" data-en="Guide" data-tr="Rehber">Guide</a>
+          <a href="#videos" data-en="Videos" data-tr="Videolar">Videos</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2025 Adam's Trip. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
